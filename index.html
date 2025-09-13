@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Firlian Agna Syahrial — Fotografer Profesional</title>
+  <meta name="description" content="Firlian Agna Syahrial — Fotografer & Videografer. Layanan: wedding, portrait, fashion, produk. Portofolio premium dengan gaya modern & vintage." />
+  <meta name="author" content="Firlian Agna Syahrial">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Firlian Agna Syahrial — Fotografer Profesional">
+  <meta property="og:description" content="Fotografi profesional untuk wedding, fashion, produk & acara. Portfolio premium dengan estetika vintage-modern.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            vintageCream: '#F6EDE0',
+            vintageBrown: '#6B4C3B',
+            vintageAccent: '#C08A44',
+            deepCharcoal: '#1F1F1F',
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Small custom styles */
+    :root{--glass: rgba(255,255,255,0.75);}
+    .hero-bg {
+      background: linear-gradient(180deg, rgba(27,24,21,0.35), rgba(27,24,21,0.45)),
+                  url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+    .vintage-frame {
+      box-shadow: 0 6px 18px rgba(16,12,8,0.35);
+      border: 6px solid rgba(255,255,255,0.9);
+    }
+    .sepia {
+      filter: saturate(0.9) contrast(1.02) sepia(0.18);
+    }
+    /* Lightbox styles */
+    .lightbox {
+      background: rgba(16,12,8,0.85);
+      backdrop-filter: blur(4px);
+    }
+    /* subtle vintage animation */
+    @keyframes floaty { 0% {transform:translateY(0)} 50% {transform:translateY(-6px)} 100% {transform:translateY(0)} }
+    .floaty { animation: floaty 6s ease-in-out infinite; }
+  </style>
+</head>
+<body class="antialiased bg-vintageCream text-deepCharcoal font-sans">
+
+  <!-- NAV -->
+  <header class="hero-bg text-white sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="rounded-full bg-vintageAccent p-2 text-deepCharcoal font-serif text-lg">FAS</div>
+        <div>
+          <div class="font-serif text-xl">Firlian Agna Syahrial</div>
+          <div class="text-xs opacity-90">Fotografer • Videografer • Content Creator</div>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#portfolio" class="hover:text-vintageAccent transition">Portfolio</a>
+        <a href="#services" class="hover:text-vintageAccent transition">Layanan</a>
+        <a href="#about" class="hover:text-vintageAccent transition">Tentang</a>
+        <a href="#contact" class="hover:text-vintageAccent transition">Booking</a>
+        <a id="ctaBookTop" href="#contact" class="bg-vintageAccent text-white px-4 py-2 rounded shadow">Booking</a>
+      </nav>
+
+      <div class="md:hidden">
+        <button id="mobileToggle" class="p-2"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="hidden bg-black/30">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col gap-3">
+        <a class="text-white" href="#portfolio">Portfolio</a>
+        <a class="text-white" href="#services">Layanan</a>
+        <a class="text-white" href="#about">Tentang</a>
+        <a class="text-white" href="#contact">Booking</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-bg py-28">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+      <div class="text-white">
+        <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight tracking-tight">Momenmu, Ditangkap Dengan Estetika</h1>
+        <p class="mt-4 max-w-lg text-sm opacity-90">Saya menangkap cerita visual untuk wedding, fashion, brand & personal. Gaya: modern, bold, dengan sentuhan vintage yang hangat — hasil yang berkelas dan abadi.</p>
+
+        <div class="mt-6 flex gap-3">
+          <a href="#portfolio" class="bg-white text-deepCharcoal px-5 py-3 rounded shadow font-semibold">Lihat Portofolio</a>
+          <a href="#contact" class="border border-white text-white px-5 py-3 rounded font-medium">Booking Sekarang</a>
+        </div>
+
+        <div class="mt-6 flex gap-4 text-xs opacity-90">
+          <div class="flex items-center gap-2"><i class="fas fa-camera text-vintageAccent"></i> Wedding & Event</div>
+          <div class="flex items-center gap-2"><i class="fas fa-portrait text-vintageAccent"></i> Portrait & Fashion</div>
+          <div class="flex items-center gap-2"><i class="fas fa-box-open text-vintageAccent"></i> Produk & Komersial</div>
+        </div>
+      </div>
+
+      <div class="hidden md:block">
+        <div class="vintage-frame overflow-hidden rounded-lg">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Portfolio highlight" class="w-full h-96 object-cover sepia">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <main class="max-w-6xl mx-auto px-6 -mt-12">
+    <section id="portfolio" class="bg-white rounded-xl shadow p-6">
+      <div class="flex items-center justify-between">
+        <h2 class="font-serif text-2xl">Portofolio Terpilih</h2>
+        <div class="text-sm text-gray-600">Klik foto untuk lihat lebih besar</div>
+      </div>
+
+      <div class="mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <!-- Portfolio items (IDs p1..p8) -->
+        <figure class="cursor-pointer group overflow-hidden rounded-lg" data-img="https://img.pikbest.com/backgrounds/20250105/couple-silhouette-in-rose-archway-at-sunset-for-romantic-wedding-and-love-themes_11341729.jpg!w700wp" data-caption="Wedding • Senja Romantis">
+          <img src="https://img.pikbest.com/backgrounds/20250105/couple-silhouette-in-rose-archway-at-sunset-for-romantic-wedding-and-love-themes_11341729.jpg!w700wp" class="w-full h-48 object-cover transform group-hover:scale-105 transition" alt="">
+          <figcaption class="mt-2 text-sm text-gray-700">Wedding • Senja Romantis</figcaption>
+        </figure>
+
+        <figure class="cursor-pointer group overflow-hidden rounded-lg" data-img="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80" data-caption="Portrait • Studio Fashion">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" class="w-full h-48 object-cover transform group-hover:scale-105 transition" alt="">
+          <figcaption class="mt-2 text-sm text-gray-700">Portrait • Studio Fashion</figcaption>
+        </figure>
+
+        <figure class="cursor-pointer group overflow-hidden rounded-lg" data-img="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=1200&q=80" data-caption="Produk • Flatlay Minimal">
+          <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=800&q=80" class="w-full h-48 object-cover transform group-hover:scale-105 transition" alt="">
+          <figcaption class="mt-2 text-sm text-gray-700">Produk • Flatlay Minimal</figcaption>
+        </figure>
+
+        <figure class="cursor-pointer group overflow-hidden rounded-lg" data-img="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=1200&q=80" data-caption="Editorial • Street Fashion">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=800&q=80" class="w-full h-48 object-cover transform group-hover:scale-105 transition" alt="">
+          <figcaption class="mt-2 text-sm text-gray-700">Editorial • Street Fashion</figcaption>
+        </figure>
+
+        <figure class="cursor-pointer group overflow-hidden rounded-lg" data-img="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" data-caption="Wedding • Intimate Moments">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" class="w-full h-48 object-cover transform group-hover:scale-105 transition" alt="">
+          <figcaption class="mt-2 text-sm text-gray-700">Wedding • Intimate Moments</figcaption>
+        </figure>
+
+        <figure class="cursor-pointer group overflow-hidden rounded-lg" data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL3zyVycu6u7wit8mkHSPChNJDUZ1RFKHhcg&s" data-caption="Produk • Detail Closeup">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL3zyVycu6u7wit8mkHSPChNJDUZ1RFKHhcg&s" class="w-full h-48 object-cover transform group-hover:scale-105 transition" alt="">
+          <figcaption class="mt-2 text-sm text-gray-700">Produk • Detail Closeup</figcaption>
+        </figure>
+
+        <figure class="cursor-pointer group overflow-hidden rounded-lg" data-img="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80" data-caption="Cinematic • Outdoor Session">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" class="w-full h-48 object-cover transform group-hover:scale-105 transition" alt="">
+          <figcaption class="mt-2 text-sm text-gray-700">Cinematic • Outdoor Session</figcaption>
+        </figure>
+      </div>
+
+      <div class="mt-6 text-right">
+        <a href="#contact" class="inline-block bg-vintageAccent text-white px-4 py-2 rounded">Booking / Request Portfolio Lengkap</a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-xl shadow p-6">
+        <h3 class="font-serif text-xl mb-3">Layanan Utama</h3>
+        <ul class="space-y-3 text-sm text-gray-700">
+          <li class="flex gap-3 items-start"><div class="w-10 h-10 rounded bg-vintageAccent text-white flex items-center justify-center"><i class="fas fa-ring"></i></div><div><strong>Wedding & Prewedding</strong><div class="text-xs text-gray-600">Dokumentasi momen penuh emosi & cinematic highlights.</div></div></li>
+          <li class="flex gap-3 items-start"><div class="w-10 h-10 rounded bg-vintageAccent text-white flex items-center justify-center"><i class="fas fa-portrait"></i></div><div><strong>Portrait & Fashion</strong><div class="text-xs text-gray-600">Editorial look, personal branding, portfolio model.</div></div></li>
+          <li class="flex gap-3 items-start"><div class="w-10 h-10 rounded bg-vintageAccent text-white flex items-center justify-center"><i class="fas fa-camera-retro"></i></div><div><strong>Produk & Komersial</strong><div class="text-xs text-gray-600">Foto produk untuk e-commerce & katalog.</div></div></li>
+          <li class="flex gap-3 items-start"><div class="w-10 h-10 rounded bg-vintageAccent text-white flex items-center justify-center"><i class="fas fa-video"></i></div><div><strong>Videografi (add-on)</strong><div class="text-xs text-gray-600">Short film, highlight reels, content untuk sosial media.</div></div></li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-6">
+        <h3 class="font-serif text-xl mb-3">Paket (Contoh)</h3>
+        <div class="space-y-3 text-sm">
+          <div class="p-4 border rounded flex justify-between items-center">
+            <div><strong>Basic Portrait</strong><div class="text-xs text-gray-600">1 jam sesi • 10 foto edit • 1 lokasi</div></div>
+            <div class="font-semibold">Rp 750.000</div>
+          </div>
+          <div class="p-4 border rounded flex justify-between items-center">
+            <div><strong>Wedding Silver</strong><div class="text-xs text-gray-600">4 jam dokumentasi • 150 foto edit • highlights 2-3 menit</div></div>
+            <div class="font-semibold">Rp 3.500.000</div>
+          </div>
+          <div class="p-4 border rounded flex justify-between items-center">
+            <div><strong>Produk Pro</strong><div class="text-xs text-gray-600">Fotografi & retouch • 20 foto • setup lighting</div></div>
+            <div class="font-semibold">Rp 1.500.000</div>
+          </div>
+          <div class="text-xs text-gray-600">*Harga contoh — hubungi untuk paket custom & diskon.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="mt-8 bg-white rounded-xl p-6 shadow">
+      <div class="grid md:grid-cols-3 gap-6 items-center">
+        <div class="md:col-span-1">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="Fotografer" class="rounded-lg vintage-frame w-full h-full object-cover">
+        </div>
+        <div class="md:col-span-2">
+          <h3 class="font-serif text-2xl mb-3">Halo, aku Firlian Agna Syahrial</h3>
+          <p class="text-sm text-gray-700">Saya seorang fotografer & videografer yang fokus pada storytelling visual. Dengan pengalaman di event, fashion & produk, saya membantu brand dan individu tampil lebih berkarakter lewat visual yang matang secara komposisi, pencahayaan, dan mood.</p>
+
+          <div class="mt-4 flex gap-3">
+            <div class="text-sm"><strong>Peralatan:</strong> Mirrorless full-frame, lensa prime & zoom, lighting kit</div>
+            <div class="text-sm">•</div>
+            <div class="text-sm"><strong>Area:</strong> Jakarta & Sekitarnya (outstation tersedia)</div>
+          </div>
+
+          <div class="mt-4 flex gap-3">
+            <a href="#contact" class="bg-vintageAccent text-white px-4 py-2 rounded">Booking Sekarang</a>
+            <a href="https://instagram.com/" target="_blank" class="border px-4 py-2 rounded">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / BOOKING -->
+    <section id="contact" class="mt-8 bg-white rounded-xl p-6 shadow">
+      <h3 class="font-serif text-2xl mb-3">Booking & Konsultasi</h3>
+      <div class="grid md:grid-cols-2 gap-6">
+        <form id="bookingForm" class="space-y-3">
+          <div>
+            <label class="text-sm">Nama</label>
+            <input id="name" type="text" required class="w-full mt-1 p-3 border rounded" placeholder="Nama lengkap" />
+          </div>
+          <div>
+            <label class="text-sm">No. HP</label>
+            <input id="phone" type="tel" required class="w-full mt-1 p-3 border rounded" placeholder="0812xxxxxxx" />
+          </div>
+          <div>
+            <label class="text-sm">Jenis Layanan</label>
+            <select id="service" class="w-full mt-1 p-3 border rounded">
+              <option>Wedding</option>
+              <option>Portrait / Fashion</option>
+              <option>Produk / Komersial</option>
+              <option>Event</option>
+              <option>Videografi (add-on)</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-sm">Tanggal / Catatan</label>
+            <input id="date" type="text" class="w-full mt-1 p-3 border rounded" placeholder="dd-mm-yyyy atau catatan lokasi" />
+          </div>
+          <div>
+            <label class="text-sm">Pesan</label>
+            <textarea id="notes" rows="4" class="w-full mt-1 p-3 border rounded" placeholder="Detail singkat kebutuhanmu (opsional)"></textarea>
+          </div>
+
+          <div class="flex gap-3">
+            <button id="sendWA" type="button" class="bg-vintageAccent text-white px-5 py-3 rounded font-semibold">Kirim via WhatsApp</button>
+            <button id="downloadQuote" type="button" class="border px-5 py-3 rounded">Minta Quote</button>
+          </div>
+        </form>
+
+        <div class="p-4 rounded-lg bg-vintageCream border">
+          <h4 class="font-semibold mb-2">Cara Kerja</h4>
+          <ol class="list-decimal pl-5 text-sm space-y-2 text-gray-700">
+            <li>Kirim detail booking via WhatsApp.</li>
+            <li>Kami konfirmasi ketersediaan & kirim estimasi harga.</li>
+            <li>DP untuk penguncian tanggal, lalu sesi dilaksanakan.</li>
+            <li>Hasil dikirim sesuai jadwal retouch yang disepakati.</li>
+          </ol>
+
+          <div class="mt-4">
+            <div class="text-sm font-semibold">Testimoni singkat</div>
+            <div class="mt-2 text-xs italic text-gray-700">"Hasil foto sangat cinematic & cepat komunikasinya — recommended!" — A. Putri</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX (hidden) -->
+  <div id="lightbox" class="fixed inset-0 hidden items-center justify-center z-50 lightbox">
+    <div class="max-w-4xl mx-auto p-6">
+      <div class="relative bg-white rounded-lg overflow-hidden">
+        <button id="lbClose" class="absolute right-3 top-3 p-2 text-gray-700"><i class="fas fa-times"></i></button>
+        <img id="lbImg" src="" alt="" class="w-full h-[70vh] object-contain bg-black">
+        <div id="lbCaption" class="p-4 text-sm text-gray-700 bg-vintageCream"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="mt-12 pb-10 text-center text-sm text-gray-600">
+    © 2025 Firlian Agna Syahrial • Fotografi & Videografi • Jakarta <br>
+    <span class="text-xs text-gray-500">Developed by <a href="https://mhteams.my.id" target="_blank" class="hover:underline">MHTeams</a></span>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    // ====== CONFIG: ganti nomor WA (format internasional tanpa +) ======
+    const WHATSAPP_NUMBER = '6281234567890'; // <-- ganti nomormu di sini
+
+    // Mobile menu toggle
+    document.getElementById('mobileToggle').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // Lightbox
+    document.querySelectorAll('figure[data-img]').forEach(fig => {
+      fig.addEventListener('click', () => {
+        const img = fig.getAttribute('data-img');
+        const caption = fig.getAttribute('data-caption') || '';
+        document.getElementById('lbImg').src = img;
+        document.getElementById('lbCaption').textContent = caption;
+        document.getElementById('lightbox').classList.remove('hidden');
+        document.getElementById('lightbox').classList.add('flex');
+      });
+    });
+    document.getElementById('lbClose').addEventListener('click', () => {
+      document.getElementById('lightbox').classList.add('hidden');
+      document.getElementById('lightbox').classList.remove('flex');
+      document.getElementById('lbImg').src = '';
+    });
+    document.getElementById('lightbox').addEventListener('click', (e) => {
+      if(e.target.id === 'lightbox') {
+        document.getElementById('lbClose').click();
+      }
+    });
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const href = a.getAttribute('href');
+        if(href.startsWith('#')){
+          e.preventDefault();
+          const el = document.querySelector(href);
+          if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      });
+    });
+
+    // WhatsApp booking
+    function buildMessage(){
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const date = document.getElementById('date').value.trim();
+      const notes = document.getElementById('notes').value.trim();
+
+      if(!name || !phone){
+        alert('Mohon isi nama dan no. HP.');
+        return null;
+      }
+
+      let msg = `Halo, saya ingin booking fotografi:\n\nNama: ${name}\nNo HP: ${phone}\nLayanan: ${service}\nTanggal/Catatan: ${date}\nCatatan: ${notes}\n\nMohon info ketersediaan & estimasi harga. Terima kasih.`;
+      return msg;
+    }
+
+    document.getElementById('sendWA').addEventListener('click', () => {
+      const msg = buildMessage();
+      if(!msg) return;
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    });
+
+    // Download simple quote (generate text file)
+    document.getElementById('downloadQuote').addEventListener('click', () => {
+      const name = document.getElementById('name').value.trim() || 'Nama';
+      const phone = document.getElementById('phone').value.trim() || '0812xxxx';
+      const service = document.getElementById('service').value;
+      const date = document.getElementById('date').value.trim() || '-';
+      const notes = document.getElementById('notes').value.trim() || '-';
+      const quote = `REQUEST QUOTE\n\nNama: ${name}\nNo HP: ${phone}\nLayanan: ${service}\nTanggal/Catatan: ${date}\nCatatan: ${notes}\n\nMohon konfirmasi ketersediaan & estimasi harga.`;
+      const blob = new Blob([quote], {type: 'text/plain'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `quote_${name.replace(/\s+/g,'_')}.txt`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    // Small UX: focus first input after scroll to contact
+    const ctaBook = document.getElementById('ctaBookTop');
+    if(ctaBook){
+      ctaBook.addEventListener('click', () => {
+        setTimeout(()=> document.getElementById('name').focus(), 600);
+      });
+    }
+
+    // Accessibility: close lightbox on ESC
+    document.addEventListener('keydown', (e) => {
+      if(e.key === 'Escape'){
+        const lb = document.getElementById('lightbox');
+        if(!lb.classList.contains('hidden')) document.getElementById('lbClose').click();
+      }
+    });
+
+    // small optimization: lazy load images (native)
+    document.querySelectorAll('img').forEach(img=>{
+      if(!img.hasAttribute('loading')) img.setAttribute('loading','lazy');
+    });
+  </script>
+</body>
+</html>
